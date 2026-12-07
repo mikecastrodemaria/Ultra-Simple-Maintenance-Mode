@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ultra Simple Maintenance Mode\n"
+"POT-Creation-Date: 2023-05-04 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Mike Castro Demaria <mcd@ultra-prod.com>\n"
+"Language-Team: Mike Castro Demaria <mcd@ultra-prod.com>\n"
+"Language: English\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.1.1\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Poedit-KeywordsList: _,_e\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: ultra-simple-maintenance-mode.php:24
+msgid "Ultra Simple Maintenance Mode"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:25
+msgid "Maintenance Mode"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:26
+msgid "Activate a maintenance mode for your website that redirects visitors simply to the login page."
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:29
+msgid "1.1.0"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:30
+msgid "5.8"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:31
+msgid "7.4"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:34
+msgid "Mike Castro Demaria"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:35
+msgid "GPL-2.0-or-later"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:36
+msgid "https://www.ultra-prod.com/"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:37
+msgid "usmm"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:44
+msgid "Maintenance Mode Settings"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:48
+msgid "Choose whether to activate or deactivate maintenance mode for your website."
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:49
+msgid "If you choose to display the default maintenance page, the following defalut settings will be used:"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:50
+msgid "Logo: The default WordPress logo or your website logo if available"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:51
+msgid "Site Title: Your website name"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:52
+msgid "Tagline: Your website description"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:53
+msgid "Background Color:"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:54
+msgid "Maintenance Message:"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:63
+msgid "Activate Maintenance Mode"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:67
+msgid "Deactivate Maintenance Mode"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:80
+msgid "Redirect to WP-Admin or display default maintenance page"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:90
+msgid "Background Color"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:101
+msgid "Maintenance Message"
+msgstr ""
+
+#: ultra-simple-maintenance-mode.php:106
+msgid "Settings"
+msgstr ""
+
